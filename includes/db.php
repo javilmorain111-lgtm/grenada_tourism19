@@ -1,9 +1,9 @@
 <?php
-$servername = "localhost";
-$username = "root";
-$password = "";
+$servername = "mysql-3c5a4015-javilmorain111-5cc9.g.aivencloud.com";
+$username = "avnadmin";
+$password = "$2y$10$eaYq26g.cp.ydPv8KKffF.bXm..0ukwR0VXXVRG/dtAnxNY7qmIbq";
 $dbname = "grenada_tourism1";
-$port = 3306; // Updated port for MySQL
+$port = 25830;
 
 // Create connection
 $conn = new mysqli($servername, $username, $password, $dbname, $port);
